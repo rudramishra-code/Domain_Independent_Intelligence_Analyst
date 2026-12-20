@@ -95,6 +95,9 @@ The report includes:
 - Evidence needed to investigate each hypothesis
 - Structured document extractions
 
+<img width="1536" height="1024" alt="Domain Independent Intelligence Pipeline" src="https://github.com/user-attachments/assets/db7ce355-fe46-45ed-b318-7bed78835b11" />
+
+
 ## Current limitations
 
 This is an experimental notebook-based project, not a finished autonomous fact-checking platform.
@@ -135,6 +138,12 @@ The current implementation is provided as a Jupyter notebook intended to run in 
 6. Run the extraction and analysis workflow to generate the structured outputs and report.
 
 Model availability and API access may affect whether the notebook runs successfully.
+
+<img width="408" height="383" alt="first_1" src="https://github.com/user-attachments/assets/5ca896ed-8f84-4834-869f-b4d4eff9d359" />
+
+<img width="348" height="441" alt="second_2" src="https://github.com/user-attachments/assets/ec6cb220-b014-4d3a-8a4f-c36ebb8e11d9" />
+
+
 
 ## Project direction
 
