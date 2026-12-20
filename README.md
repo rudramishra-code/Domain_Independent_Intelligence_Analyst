@@ -143,6 +143,9 @@ Model availability and API access may affect whether the notebook runs successfu
 
 <img width="348" height="441" alt="second_2" src="https://github.com/user-attachments/assets/ec6cb220-b014-4d3a-8a4f-c36ebb8e11d9" />
 
+<img width="353" height="443" alt="third_3" src="https://github.com/user-attachments/assets/d58bbbe2-bb0f-4402-92f5-906dcd51d6fb" />
+
+<img width="354" height="412" alt="fourth_4" src="https://github.com/user-attachments/assets/644b8ff6-3f59-4339-9c55-1b27a0e73768" />
 
 
 ## Project direction
