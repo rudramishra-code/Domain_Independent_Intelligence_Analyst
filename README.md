@@ -95,7 +95,8 @@ The report includes:
 - Evidence needed to investigate each hypothesis
 - Structured document extractions
 
-<img width="1536" height="1024" alt="Domain Independent Intelligence Pipeline" src="https://github.com/user-attachments/assets/db7ce355-fe46-45ed-b318-7bed78835b11" />
+<img width="3072" height="2084" alt="goodphoto" src="https://github.com/user-attachments/assets/8c4bfefa-b791-4d24-896c-9580ab82f852" />
+
 
 
 ## What It's For & Who It's For
