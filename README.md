@@ -98,6 +98,19 @@ The report includes:
 <img width="1536" height="1024" alt="Domain Independent Intelligence Pipeline" src="https://github.com/user-attachments/assets/db7ce355-fe46-45ed-b318-7bed78835b11" />
 
 
+## What It's For & Who It's For
+
+This project is designed to investigate inconsistencies, contradictions, and gaps in information across documents and datasets. Instead of simply extracting information, it organizes claims, assertions, and supporting evidence into structured representations, helping users identify potential conflicts and explore ways to investigate them.
+
+It can be useful in scenarios such as:
+
+- **Researchers and Analysts** – Comparing findings across research papers or reports, such as identifying when two reports provide different figures for the same metric.
+- **Students and Academics** – Examining technical papers to identify differences between stated assumptions, experimental results, and conclusions.
+- **Engineers and Technical Teams** – Investigating engineering reports where proposed solutions, measured results, or design specifications do not agree.
+- **Data Professionals** – Examining datasets containing conflicting records, such as different dates, values, or descriptions for the same entity.
+
+The goal is to move beyond information extraction towards systematic information investigation, helping users understand not just *what information exists*, but also *where potential inconsistencies occur and how they can be examined*.
+
 ## Current limitations
 
 This is an experimental notebook-based project, not a finished autonomous fact-checking platform.
