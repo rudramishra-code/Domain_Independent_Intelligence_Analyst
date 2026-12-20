@@ -1,8 +1,5 @@
 # Domain_Independent_Intelligence_Analyst
 A domain-independent investigative analysis system that transforms document information into potential inconsistencies, generates competing explanatory hypotheses, and identifies the evidence needed to investigate them.
-# Domain Independent Intelligence Analyst
-
-An experimental document-analysis system that extracts structured information, identifies potential inconsistencies, generates competing explanations, and outlines the evidence needed to investigate them.
 
 The goal is not simply to tell whether a document is right or wrong. It is to help an investigator understand **what may be inconsistent, why it may have happened, and what information could help determine the explanation.**
 
